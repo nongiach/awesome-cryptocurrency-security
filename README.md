@@ -37,6 +37,8 @@
 
 [vs code](https://diligence.consensys.net/blog/2019/10/solidity-visual-auditor-extension-for-vs-code/) - Solidity Visual Auditor Extension for VS Code
 
+[IMBA Wallet KYT & Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP server and OpenAPI 3.0.3 integration (`https://api-docs.imbawallet.com/agent`) providing Ed25519-signed KYT crypto address risk screening for TRON USDT, Ethereum, and Bitcoin with zero crypto-withdrawal endpoints.
+
 ## Blogs
 
 [muellerberndt](https://medium.com/@muellerberndt/practical-smart-contract-security-analysis-and-exploitation-part-1-6c2f2320b0c) - Practical Smart Contract Security Analysis and Exploitation— Part 1
